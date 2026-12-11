@@ -32,11 +32,6 @@
                >
         </Frame>
         <ListView d:ItemsSource="{d:SampleData ItemCount=23}" Grid.Column="0" Grid.Row="0" Grid.RowSpan="2">
-            <ListView.View>
-                <GridView>
-                    <GridViewColumn/>
-                </GridView>
-            </ListView.View>
         </ListView>
     </Grid>
 </Page>
