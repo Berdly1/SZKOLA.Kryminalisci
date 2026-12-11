@@ -25,16 +25,18 @@
              VerticalContentAlignment="Center"
              Grid.Column="2"
              Grid.Row="0" Background="#FFD8D8D8"/>
-        <TextBox x:Name="Przykladowi" HorizontalAlignment="Left"
-            TextWrapping="Wrap"
-            Text="TextBox" 
-            VerticalAlignment="Top" 
-            Width="200" HorizontalContentAlignment="Center" Margin="0,0,20,0"/>
         <Frame x:Name="BlokGlowny" 
                Grid.Column="3" 
                Grid.Row="1" 
                Grid.ColumnSpan="2" 
                >
         </Frame>
+        <ListView d:ItemsSource="{d:SampleData ItemCount=5}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn/>
+                </GridView>
+            </ListView.View>
+        </ListView>
     </Grid>
 </Page>
