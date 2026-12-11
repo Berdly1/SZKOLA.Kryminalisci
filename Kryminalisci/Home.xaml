@@ -23,7 +23,6 @@
         <TextBox x:Name="SearchBox"  
              Height="30" 
              VerticalContentAlignment="Center"
-             TextChanged="SearchBox_TextChanged"
              Grid.Column="2"
              Grid.Row="0" Background="#FFD8D8D8"/>
         <TextBox x:Name="Przykladowi" HorizontalAlignment="Left"
