@@ -7,13 +7,28 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Label Content="Kryminaliści" HorizontalAlignment="Center" VerticalAlignment="Top"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="413,181,0,0" VerticalAlignment="Top"/>
-        <Label Content="Label" HorizontalAlignment="Left" Margin="379,280,0,0" VerticalAlignment="Top" Height="170
-               " Width="141"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="413,181,0,0" VerticalAlignment="Top"/>
-        <Label Content="Label" HorizontalAlignment="Left" Margin="379,280,0,0" VerticalAlignment="Top" Height="170
-       " Width="141"/>
-        <Label/>
+        <TabControl>
+            <TabItem Header="Home">
+                <Grid Background="#FFE5E5E5"/>
+            </TabItem>
+            <TabItem Header="Search by form">
+                <Grid Background="#FFE5E5E5"/>
+            </TabItem>
+            <TabItem Header="Add Criminal">
+                <Grid Background="#FFE5E5E5"/>
+            </TabItem>
+ 
+        </TabControl>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200" />
+               
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+        </Grid>
     </Grid>
 </Window>
