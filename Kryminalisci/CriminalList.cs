@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Kryminalisci
 {
-    class CriminalList
+    public class CriminalList
     {
         private List<Criminal> criminals;
         public CriminalList()
