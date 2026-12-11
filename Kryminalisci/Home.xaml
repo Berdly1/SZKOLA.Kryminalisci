@@ -31,7 +31,7 @@
                Grid.ColumnSpan="2" 
                >
         </Frame>
-        <ListView d:ItemsSource="{d:SampleData ItemCount=23}" Grid.Column="0" Grid.Row="0" Grid.RowSpan="2">
+        <ListView x:Name="CriminalListView" d:ItemsSource="{d:SampleData ItemCount=23}" Grid.Column="0" Grid.Row="0" Grid.RowSpan="2">
         </ListView>
     </Grid>
 </Page>

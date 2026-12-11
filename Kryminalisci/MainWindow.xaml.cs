@@ -19,6 +19,7 @@ namespace Kryminalisci
         public MainWindow()
         {
             InitializeComponent();
+            GlobalVariables.LoadCriminalists();
         }
     }
 }

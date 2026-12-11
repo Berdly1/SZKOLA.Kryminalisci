@@ -23,6 +23,7 @@ namespace Kryminalisci
         public Home()
         {
             InitializeComponent();
+            CriminalListView.ItemsSource = GlobalVariables.criminalList.GetAllCriminals();
         }
     }
 }
