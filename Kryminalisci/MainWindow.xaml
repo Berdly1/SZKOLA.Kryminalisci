@@ -7,14 +7,14 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <TabControl>
-            <TabItem Header="Home">
+        <TabControl x:Name="NavigationTabs" SelectionChanged="NavigationTabs_SelectionChanged">
+            <TabItem Header="Home" Tag="Home.xaml">
                 <Grid Background="#FFE5E5E5"/>
             </TabItem>
-            <TabItem Header="Search by form">
+            <TabItem Header="Search by form" Tag="Form.xaml">
                 <Grid Background="#FFE5E5E5"/>
             </TabItem>
-            <TabItem Header="Add Criminal">
+            <TabItem Header="Add Criminal" Tag="Add.xaml">
                 <Grid Background="#FFE5E5E5"/>
             </TabItem>
  

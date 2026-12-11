@@ -20,5 +20,13 @@ namespace Kryminalisci
         {
             InitializeComponent();
         }
+
+        private void NavigationTabs_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (NavigationTabs.SelectedItem is TabItem wybranyTab && wybranyTab.Tag is string sciezkaStrony)
+            {
+                NameFrame.Navigate(new Uri(sciezkaStrony, UriKind.Relative));
+            }
+        }
     }
 }
