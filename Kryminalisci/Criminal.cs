@@ -35,12 +35,20 @@ namespace Kryminalisci
             {
                 Name = name;
             }
+            else
+            {
+                return;
+            }
         }
         public void UpdateSurname(string surname)
         {
             if(!string.IsNullOrWhiteSpace(surname))
             {
                 Surname = surname;
+            }
+            else
+            {
+                return;
             }
         }
         public void UpdateAge(int age)
@@ -49,6 +57,10 @@ namespace Kryminalisci
             {
                 Age = age;
             }
+            else
+            {
+                return;
+            }
         }
         public void UpdateCrime(string crime)
         {
@@ -56,12 +68,20 @@ namespace Kryminalisci
             {
                 Crime = crime;
             }
+            else
+            {
+                return;
+            }
         }
         public void UpdateNationality(string nationality)
         {
-            if(!string.IsNullOrWhiteSpace(nationality))
+            if (!string.IsNullOrWhiteSpace(nationality))
             {
                 Nationality = nationality;
+            }
+            else
+            {
+                return;
             }
         }
     }
