@@ -14,5 +14,6 @@
         <Button Content="Button" HorizontalAlignment="Left" Margin="413,181,0,0" VerticalAlignment="Top"/>
         <Label Content="Label" HorizontalAlignment="Left" Margin="379,280,0,0" VerticalAlignment="Top" Height="170
        " Width="141"/>
+        <Label/>
     </Grid>
 </Window>
