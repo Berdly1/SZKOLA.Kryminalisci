@@ -7,18 +7,16 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <TabControl x:Name="NavigationTabs" SelectionChanged="NavigationTabs_SelectionChanged">
+        <TabControl x:Name="NavigationTabs">
             <TabItem Header="Home" Tag="Home.xaml">
-                <Grid Background="#FFE5E5E5"/>
+                <Frame x:Name="Home" Source="Home.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
             <TabItem Header="Search by form" Tag="Form.xaml">
-                <Grid Background="#FFE5E5E5"/>
+                <Frame x:Name="Form" Source="Form.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
             <TabItem Header="Add Criminal" Tag="Add.xaml">
-                <Grid Background="#FFE5E5E5"/>
+                <Frame x:Name="Add" Source="Add.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
- 
         </TabControl>
-        <Frame x:Name="NameFrame"/>
     </Grid>
 </Window>
