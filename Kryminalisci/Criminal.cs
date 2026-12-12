@@ -27,7 +27,7 @@ namespace Kryminalisci
 
         public override string ToString()
         {
-            return $"{Name} {Surname}, Age: {Age}, Crime: {Crime}, Nationality: {Nationality}";
+            return $"{Name} {Surname}, Wiek: {Age}";
         }
         public void UpdateName(string name)
         {
