@@ -13,16 +13,30 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
+
 namespace Kryminalisci
 {
-    /// <summary>
-    /// Logika interakcji dla klasy FormWyswietlanie.xaml
-    /// </summary>
     public partial class FormWyswietlanie : Page
     {
         public FormWyswietlanie()
         {
             InitializeComponent();
+        }
+
+        public FormWyswietlanie(
+            string name,
+            string surname,
+            string eye,
+            string hair,
+            string nationality,
+            string crime) : this()
+        {
+            NameResult.Text = name;
+            SurnameResult.Text = surname;
+            EyeResult.Text = eye;
+            HairResult.Text = hair;
+            NationalityResult.Text = nationality;
+            CrimeResult.Text = crime;
         }
     }
 }

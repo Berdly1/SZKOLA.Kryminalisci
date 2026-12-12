@@ -75,6 +75,5 @@
             <TextBlock x:Name="CrimeResult"
                        FontSize="18"/>
         </StackPanel>
-
     </Grid>
 </Page>

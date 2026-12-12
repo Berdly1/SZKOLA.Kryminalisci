@@ -12,7 +12,7 @@
                 <Frame x:Name="Home" Source="Home.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
             <TabItem Header="Search by form" Tag="Form.xaml">
-                <Frame x:Name="Form" Source="Form.xaml" NavigationUIVisibility="Hidden"/>
+                <Frame x:Name="SearchFrame" Source="Form.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
             <TabItem Header="Add Criminal" Tag="Add.xaml">
                 <Frame x:Name="Add" Source="Add.xaml" NavigationUIVisibility="Hidden"/>

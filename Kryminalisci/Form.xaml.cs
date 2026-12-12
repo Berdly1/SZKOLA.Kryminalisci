@@ -15,14 +15,26 @@ using System.Windows.Shapes;
 
 namespace Kryminalisci
 {
-    /// <summary>
-    /// Logika interakcji dla klasy Form.xaml
-    /// </summary>
     public partial class Form : Page
     {
+        public event Action<string, string, string, string, string, string>?
+            SearchRequested;
+
         public Form()
         {
             InitializeComponent();
+        }
+
+        private void Check_Click(object sender, RoutedEventArgs e)
+        {
+            SearchRequested?.Invoke(
+                Name.Text,
+                Surname.Text,
+                Eye.Text,
+                Hair.Text,
+                Nationality.Text,
+                Crime.Text
+            );
         }
     }
 }
