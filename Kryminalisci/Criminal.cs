@@ -27,7 +27,11 @@ namespace Kryminalisci
 
         public override string ToString()
         {
+<<<<<<< HEAD
             return $"{Name} {Surname}, Wiek: {Age}";
+=======
+            return $"{Name} {Surname}, Age: {Age}";
+>>>>>>> Criminal_CriminalList
         }
         public void UpdateName(string name)
         {
