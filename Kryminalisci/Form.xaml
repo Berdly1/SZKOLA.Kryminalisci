@@ -6,9 +6,65 @@
       xmlns:local="clr-namespace:Kryminalisci"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="Form">
+      Title="Form"
+      Background="White">
 
-    <Grid>
-        
+    <Grid Margin="30px">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock 
+                   Grid.Row="0"
+                   Text="Wypełnij formularz"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Margin="0,0,0,20" 
+                   HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Name:"/>
+            <TextBox x:Name="Name"
+                     Height="30"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2">
+            <TextBlock Text="Surname:"/>
+            <TextBox x:Name="Surname"
+                     Height="30"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3">
+            <TextBlock Text="Eye color:"/>
+            <TextBox x:Name="Eye"
+                     Height="30"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="4">
+            <TextBlock Text="Hair color:"/>
+            <TextBox x:Name="Hair"
+                     Height="30"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="5">
+            <TextBlock Text="Nationality:"/>
+            <TextBox x:Name="Nationality"
+                     Height="30"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="6">
+            <TextBlock Text="Type of crime:"/>
+            <TextBox x:Name="Crime"
+                     Height="30"/>
+        </StackPanel>
+        <Button x:Name="Check" Content="Sprawdź wyniki" HorizontalAlignment="Center" Grid.Row="7" VerticalAlignment="Bottom" Width="230" Height="30" Margin="0,10,0,0" VerticalContentAlignment="Center"/>
+
     </Grid>
 </Page>
