@@ -1,4 +1,6 @@
-﻿using System.Text;
+﻿
+using System;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -19,7 +21,19 @@ namespace Kryminalisci
         public MainWindow()
         {
             InitializeComponent();
+
             GlobalVariables.LoadCriminalists();
+
+            Form searchForm = new Form();
+            searchForm.SetFormData += ShowResults;
+
+            FormFrame.Navigate(searchForm);
+        }
+        private void ShowResults(List<string> formData)
+        {
+            FormWyswietlanie resultsPage = new FormWyswietlanie(formData);
+
+            FormFrame.Navigate(resultsPage);
         }
     }
 }
