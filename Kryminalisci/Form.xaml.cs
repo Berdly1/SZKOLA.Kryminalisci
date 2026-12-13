@@ -17,24 +17,23 @@ namespace Kryminalisci
 {
     public partial class Form : Page
     {
-        public Action<List<string>>? SetFormData { get; set; }
         public Form()
         {
             InitializeComponent();
         }
+
         private void Check_Click(object sender, RoutedEventArgs e)
         {
-            SetFormData?.Invoke(
-                new List<string>
-                {
-                    Name.Text,
-                    Surname.Text,
-                    Eye.Text,
-                    Hair.Text,
-                    Nationality.Text,
-                    Crime.Text
-                }
-            );
+            List<string> formData = new List<string>
+            {
+                Name.Text,
+                Surname.Text,
+                Eye.Text,
+                Hair.Text,
+                Nationality.Text,
+                Crime.Text
+            };
+            NavigationService?.Navigate(new FormWyswietlanie(formData));
         }
     }
 }
