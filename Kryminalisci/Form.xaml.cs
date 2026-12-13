@@ -17,7 +17,7 @@ namespace Kryminalisci
 {
     public partial class Form : Page
     {
-        public Action<string, string, string, string, string, string>? SetFormData { get; set; }
+        public Action<List<string>>? SetFormData { get; set; }
         public Form()
         {
             InitializeComponent();
@@ -25,12 +25,15 @@ namespace Kryminalisci
         private void Check_Click(object sender, RoutedEventArgs e)
         {
             SetFormData?.Invoke(
-                Name.Text,
-                Surname.Text,
-                Eye.Text,
-                Hair.Text,
-                Nationality.Text,
-                Crime.Text
+                new List<string>
+                {
+                    Name.Text,
+                    Surname.Text,
+                    Eye.Text,
+                    Hair.Text,
+                    Nationality.Text,
+                    Crime.Text
+                }
             );
         }
     }

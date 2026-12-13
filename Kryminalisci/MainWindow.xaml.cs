@@ -23,6 +23,15 @@ namespace Kryminalisci
             InitializeComponent();
 
             GlobalVariables.LoadCriminalists();
+            Form searchForm = new Form();
+            searchForm.SetFormData += ShowResults;
+            FormFrame.Navigate(searchForm);
+        }
+        private void ShowResults(List<string> formData)
+        {
+            FormWyswietlanie resultsPage = new FormWyswietlanie(formData);
+
+            FormFrame.Navigate(resultsPage);
         }
     }
 }
