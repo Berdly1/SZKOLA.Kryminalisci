@@ -12,17 +12,36 @@ namespace Kryminalisci
         public string Name { get; set; }
         public string Surname { get; set; }
         public int Age { get; set; }
+        public float Height { get; set; }
+        public float Weight { get; set; }
+        public string EyeColor { get; set; }
+        public string HairColor { get; set; }
         public string Crime { get; set; }
         public string Nationality { get; set; }
-
-
-        public Criminal(string name, string surname, int age, string crime = "Brak informacji", string nationality = "Brak informacji")
+        public string CharacteristicFeatures { get; set; }
+        public Criminal(
+            string name, 
+            string surname, 
+            int age, 
+            float height,
+            float weight,
+            string eyeColor = "Brak informacji", 
+            string hairColor = "Brak informacji", 
+            string crime = "Brak informacji", 
+            string nationality = "Brak informacji", 
+            string characteristicFeatures = "Brak informacji"
+            )
         {
             Name = name;
             Surname = surname;
             Age = age;
+            Height = height;
+            Weight = weight;
+            EyeColor = eyeColor;
+            HairColor = hairColor;
             Crime = crime;
             Nationality = nationality;
+            CharacteristicFeatures = characteristicFeatures;
         }
 
         public override string ToString()
