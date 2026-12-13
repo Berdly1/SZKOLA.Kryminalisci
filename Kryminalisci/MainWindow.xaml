@@ -9,13 +9,13 @@
     <Grid>
         <TabControl x:Name="NavigationTabs">
             <TabItem Header="Home" Tag="Home.xaml">
-                <Frame x:Name="Home" Source="Home.xaml" NavigationUIVisibility="Hidden"/>
+                <Frame x:Name="HomeFrame" Source="Home.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
             <TabItem Header="Search by form" Tag="Form.xaml">
-                <Frame x:Name="SearchFrame" Source="Form.xaml" NavigationUIVisibility="Hidden"/>
+                <Frame x:Name="FormFrame" Source="Form.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
             <TabItem Header="Add Criminal" Tag="Add.xaml">
-                <Frame x:Name="Add" Source="Add.xaml" NavigationUIVisibility="Hidden"/>
+                <Frame x:Name="AddFrame" Source="Add.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
         </TabControl>
     </Grid>
