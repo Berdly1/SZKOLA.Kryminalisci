@@ -7,7 +7,7 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Add"
-      Background="White">
+      Background="#efebfc">
 
     <Grid Margin="30px">
         <Grid.RowDefinitions>
@@ -24,7 +24,7 @@
         <TextBlock 
                 Grid.Row="0"
                 Text="Dodaj kryminalistę"
-                FontSize="24"
+                FontSize="40"
                 FontWeight="Bold"
                 Margin="0,0,0,20" 
                 HorizontalAlignment="Center" VerticalAlignment="Center"/>
