@@ -1,153 +1,84 @@
 ﻿<Page x:Class="Kryminalisci.FormWyswietlanie"
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:Kryminalisci"
-      mc:Ignorable="d"
-      d:DesignHeight="450"
-      d:DesignWidth="800"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
       Title="FormWyswietlanie"
-      Background="#efebfc">
+      Background="White">
 
-    <Grid Margin="100,90,100,80">
+    <Grid Margin="30">
+
         <Grid.RowDefinitions>
-            <RowDefinition Height="2*" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="*" />
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
-
         <Grid>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="4*" />
                 <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
-
-            <TextBlock Text="Najbardziej pasująca osoba"
-                       FontSize="40"
-                       FontWeight="Bold"
-                       Foreground="#20344D"
-                       HorizontalAlignment="Center"
-                       VerticalAlignment="Top"
-                       Margin="0,10,0,0"  />
-
-            <TextBox x:Name="Procenty"
-                     Grid.Column="1"
-                     HorizontalAlignment="Center"
-                     VerticalAlignment="Center"
-                     Width="148"
-                     Height="98"
-                     TextWrapping="Wrap"
-                     Text=""
-                     Background="#DCEFEB"
-                     Foreground="#1B6665"
-                     BorderBrush="#91C7BE"
-                     BorderThickness="1"
-                     FontSize="22"
-                     FontWeight="Bold"
-                     TextAlignment="Center"
-                     VerticalContentAlignment="Center" />
+            <TextBlock Text="Osoba najbardziej pasująca do opisu"
+                   FontSize="30
+"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0,10,0,30" VerticalAlignment="Center"/>
+            <TextBox x:Name="Procenty" Grid.Column="1" HorizontalAlignment="Center"  TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Center" Width="148" Height="98" Background="#FFC8C8C8"/>
         </Grid>
 
         <StackPanel Grid.Row="1" Margin="0,10">
             <TextBlock Text="Name:"
-                       FontWeight="Bold"
-                       Foreground="#34465C"
-                       FontSize="18" />
+                       FontWeight="Bold"/>
             <TextBlock x:Name="NameResult"
-                       FontSize="18"
-                       Foreground="#20344D" />
+                       FontSize="18"/>
         </StackPanel>
 
         <StackPanel Grid.Row="2" Margin="0,10">
             <TextBlock Text="Surname:"
-                       FontWeight="Bold"
-                       Foreground="#34465C"
-                       FontSize="18" />
+                       FontWeight="Bold"/>
             <TextBlock x:Name="SurnameResult"
-                       FontSize="18"
-                       Foreground="#20344D" />
+                       FontSize="18"/>
         </StackPanel>
 
         <StackPanel Grid.Row="3" Margin="0,10">
             <TextBlock Text="Eye color:"
-                       FontWeight="Bold"
-                       Foreground="#34465C"
-                       FontSize="18" />
+                       FontWeight="Bold"/>
             <TextBlock x:Name="EyeResult"
-                       FontSize="18"
-                       Foreground="#20344D" />
+                       FontSize="18"/>
         </StackPanel>
 
         <StackPanel Grid.Row="4" Margin="0,10">
             <TextBlock Text="Hair color:"
-                       FontWeight="Bold"
-                       Foreground="#34465C"
-                       FontSize="18" />
+                       FontWeight="Bold"/>
             <TextBlock x:Name="HairResult"
-                       FontSize="18"
-                       Foreground="#20344D" />
+                       FontSize="18"/>
         </StackPanel>
 
         <StackPanel Grid.Row="5" Margin="0,10">
             <TextBlock Text="Nationality:"
-                       FontWeight="Bold"
-                       Foreground="#34465C"
-                       FontSize="18" />
+                       FontWeight="Bold"/>
             <TextBlock x:Name="NationalityResult"
-                       FontSize="18"
-                       Foreground="#20344D" />
+                       FontSize="18"/>
         </StackPanel>
 
         <StackPanel Grid.Row="6" Margin="0,10">
             <TextBlock Text="Type of crime:"
-                       FontWeight="Bold"
-                       Foreground="#34465C"
-                       FontSize="18" />
+                       FontWeight="Bold"/>
             <TextBlock x:Name="CrimeResult"
-                       FontSize="18"
-                       Foreground="#20344D" />
+                       FontSize="18"/>
         </StackPanel>
-
-        <Button x:Name="ButtonGenerate"
-                Content="Wygeneruj plik PDF"
-                HorizontalAlignment="Center"
-                Grid.Row="7"
-                VerticalAlignment="Center"
-                Height="46"
-                Padding="16,4"
-                Background="#8e81b8"
-                Foreground="White"
-                BorderBrush="#beb6d6"
-                BorderThickness="1"
-                FontSize="18"
-                FontWeight="SemiBold"
-                Cursor="Hand" Width="191">
-            <Button.Template>
-                <ControlTemplate TargetType="Button">
-                    <Border x:Name="Ramka"
-                        Background="{TemplateBinding Background}"
-                        BorderBrush="{TemplateBinding BorderBrush}"
-                        BorderThickness="{TemplateBinding BorderThickness}"
-                        CornerRadius="5">
-                        <ContentPresenter HorizontalAlignment="Center"
-                            VerticalAlignment="Center" />
-                    </Border>
-                    <ControlTemplate.Triggers>
-                        <Trigger Property="IsMouseOver" Value="True">
-                            <Setter TargetName="Ramka"
-                                Property="Background"
-                                Value="#beb6d6" />
-                        </Trigger>
-                    </ControlTemplate.Triggers>
-                </ControlTemplate>
-            </Button.Template>
-        </Button>
-
+        <StackPanel Grid.Row="7" VerticalAlignment="Center" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button x:Name="ButtonGenerate" Content="Wygeneruj plik PDF" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center"/>
+            <Button x:Name="ButtonGoBack" Content="Wróć" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center"/>
+        </StackPanel>
     </Grid>
 </Page>
