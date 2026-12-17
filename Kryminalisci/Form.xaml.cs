@@ -24,16 +24,36 @@ namespace Kryminalisci
 
         private void Check_Click(object sender, RoutedEventArgs e)
         {
-            List<string> formData = new List<string>
+            float maxZgodnosc = 0;
+            Criminal? najbardziejZgodny = null;
+            foreach (Criminal kryminalista in GlobalVariables.criminalList.GetAllCriminals())
             {
-                Name.Text,
-                Surname.Text,
-                Eye.Text,
-                Hair.Text,
-                Nationality.Text,
-                Crime.Text
-            };
-            NavigationService?.Navigate(new FormWyswietlanie(formData));
+                int score = 0;
+                if (kryminalista.Name.Trim().ToLower() == Name.Text.Trim().ToLower()) score++;
+                if (kryminalista.Surname.Trim().ToLower() == Surname.Text.Trim().ToLower()) score++;
+                if (kryminalista.EyeColor.Trim().ToLower() == Eye.Text.Trim().ToLower()) score++;
+                if (kryminalista.HairColor.Trim().ToLower() == Hair.Text.Trim().ToLower()) score++;
+                if (kryminalista.Nationality.Trim().ToLower() == Nationality.Text.Trim().ToLower()) score++;
+                if (kryminalista.Crime.Trim().ToLower() == Crime.Text.Trim().ToLower()) score++;
+                    
+                if (score > maxZgodnosc)
+                {
+                    maxZgodnosc = score;
+                    najbardziejZgodny = kryminalista;
+                    if (maxZgodnosc == 6)
+                    {
+                        break;
+                    }
+                }
+                
+            }
+            
+            if (najbardziejZgodny == null)
+            {
+                MessageBox.Show("Nie znaleziono pasującego kryminalisty.");
+                return;
+            }
+            NavigationService?.Navigate(new FormWyswietlanie(najbardziejZgodny, (maxZgodnosc/6f)*100f));
         }
     }
 }
