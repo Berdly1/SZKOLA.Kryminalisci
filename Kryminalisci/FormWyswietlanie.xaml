@@ -77,8 +77,8 @@
                        FontSize="18"/>
         </StackPanel>
         <StackPanel Grid.Row="7" VerticalAlignment="Center" Orientation="Horizontal" HorizontalAlignment="Center">
-            <Button x:Name="ButtonGenerate" Content="Wygeneruj plik PDF" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center"/>
-            <Button x:Name="ButtonGoBack" Content="Wróć" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center"/>
+            <Button x:Name="ButtonGenerate" Content="Wygeneruj plik PDF" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center" Click="ButtonGenerate_Click"/>
+            <Button x:Name="ButtonGoBack" Content="Wróć" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center" Click="ButtonGoBack_Click"/>
         </StackPanel>
     </Grid>
 </Page>
