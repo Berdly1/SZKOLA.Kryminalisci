@@ -76,6 +76,9 @@
             <TextBlock x:Name="CrimeResult"
                        FontSize="18"/>
         </StackPanel>
-        <Button x:Name="ButtonGenerate" Content="Wygeneruj plik PDF" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center"/>
+        <StackPanel Grid.Row="7" VerticalAlignment="Center" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button x:Name="ButtonGenerate" Content="Wygeneruj plik PDF" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center"/>
+            <Button x:Name="ButtonGoBack" Content="Wróć" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center"/>
+        </StackPanel>
     </Grid>
 </Page>
