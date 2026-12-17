@@ -23,6 +23,7 @@ namespace Kryminalisci
         public Add()
         {
             InitializeComponent();
+            // po kliknieciu dodaj pokazuje ze dodano pomyslnie albo ze sie nie udalo dodac
         }
     }
 }
