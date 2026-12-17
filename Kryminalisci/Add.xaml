@@ -23,7 +23,7 @@
         </Grid.RowDefinitions>
 
         <TextBlock Grid.Row="0"
-                   Text="Dodaj kryminalistę"
+                   Text="Add criminalist"
                    FontSize="40"
                    FontWeight="Bold"
                    Foreground="#20344D"
@@ -134,7 +134,7 @@
         </StackPanel>
 
         <Button x:Name="ButtonAdd"
-           Content="Dodaj"
+           Content="Add"
            Grid.Row="7"
            Width="230"
            Height="46"

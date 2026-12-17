@@ -23,7 +23,7 @@
         </Grid.RowDefinitions>
 
         <TextBlock Grid.Row="0"
-                   Text="Wypełnij formularz"
+                   Text="Fill out the form"
                    FontSize="40"
                    FontWeight="Bold"
                    Foreground="#20344D"
@@ -135,7 +135,7 @@
         </StackPanel>
 
         <Button x:Name="Check"
-        Content="Sprawdź wyniki"
+        Content="Check result"
         Grid.Row="7"
         Width="230"
         Height="46"

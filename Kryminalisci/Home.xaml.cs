@@ -41,7 +41,7 @@ namespace Kryminalisci
             {
                 return;
             }
-            BlokGlowny.Content = new FormWyswietlanie(criminal, 100f);
+            BlokGlowny.Content = new HomeSwapElement(criminal);
         }
     }
 }

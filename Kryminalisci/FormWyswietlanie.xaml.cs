@@ -1,7 +1,9 @@
-﻿using System;
+﻿using Microsoft.Win32;
+using System;
+using System.Diagnostics;
 using System.Windows;
 using System.Windows.Controls;
-using Microsoft.Win32;
+using System.Windows.Media;
 
 namespace Kryminalisci
 {
@@ -9,10 +11,6 @@ namespace Kryminalisci
     {
         private readonly Criminal? criminal;
 
-        public FormWyswietlanie()
-        {
-            InitializeComponent();
-        }
 
         public FormWyswietlanie(Criminal criminal, float zgodnosc)
         {
@@ -26,7 +24,16 @@ namespace Kryminalisci
             HairResult.Text = criminal.HairColor;
             NationalityResult.Text = criminal.Nationality;
             CrimeResult.Text = criminal.Crime;
-            Procenty.Text = $"{Math.Round(zgodnosc)}%";
+            Procenty.Text = $"{Math.Round(zgodnosc)}% accuracy";
+            double procent = Math.Round(zgodnosc);
+            if (procent == 100)
+            {
+                Procenty.Foreground = Brushes.Green;
+            }
+            if (procent < 20)
+            {
+                Procenty.Foreground = Brushes.Red;
+            }
         }
 
         private void ButtonGoBack_Click(
@@ -43,8 +50,8 @@ namespace Kryminalisci
             if (criminal is null)
             {
                 MessageBox.Show(
-                    "Brak danych kryminalisty.",
-                    "Błąd",
+                    "No criminal record.",
+                    "Error",
                     MessageBoxButton.OK,
                     MessageBoxImage.Warning);
 
@@ -68,8 +75,8 @@ namespace Kryminalisci
                 dialog.FileName);
 
             MessageBox.Show(
-                "Plik PDF został wygenerowany.",
-                "Sukces",
+                "The PDF file has been generated.",
+                "Success",
                 MessageBoxButton.OK,
                 MessageBoxImage.Information);
         }

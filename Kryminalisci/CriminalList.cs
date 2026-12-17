@@ -34,13 +34,37 @@ namespace Kryminalisci
             return criminals;
         }
 
+        //public List<Criminal> SearchCriminals(string inputText)
+        //{
+        //    return criminals
+        //        .Where(criminal =>
+        //            criminal.ToString().Contains(
+        //                inputText,
+        //                StringComparison.OrdinalIgnoreCase))
+        //        .ToList();
+        //}
         public List<Criminal> SearchCriminals(string inputText)
         {
+            if (string.IsNullOrWhiteSpace(inputText))
+            {
+                return criminals.ToList();
+            }
+
+            string fraza = inputText.Trim();
+
             return criminals
                 .Where(criminal =>
-                    criminal.ToString().Contains(
-                        inputText,
-                        StringComparison.OrdinalIgnoreCase))
+                {
+                    string wszystkieDane =
+                        $"{criminal.Name} {criminal.Surname} {criminal.Age} " +
+                        $"{criminal.Height} {criminal.Weight} {criminal.EyeColor} " +
+                        $"{criminal.HairColor} {criminal.Nationality} " +
+                        $"{criminal.Crime} {criminal.CharacteristicFeatures}";
+
+                    return wszystkieDane.Contains(
+                        fraza,
+                        StringComparison.OrdinalIgnoreCase);
+                })
                 .ToList();
         }
     }

@@ -24,11 +24,11 @@
 
         <Grid>
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="9*" />
+                <ColumnDefinition Width="8*" />
             </Grid.ColumnDefinitions>
 
-            <TextBlock Text="Najbardziej pasująca osoba"
+            <TextBlock Text="The most matching person"
                        FontSize="40"
                        FontWeight="Bold"
                        Foreground="#20344D"
@@ -117,7 +117,7 @@
             VerticalAlignment="Center">
 
             <Button x:Name="ButtonGoBack"
-            Content="Wróć"
+            Content="Back"
             Width="140"
             Height="46"
             Margin="0,0,12,0"
@@ -151,7 +151,7 @@
             </Button>
 
             <Button x:Name="ButtonGenerate"
-            Content="Wygeneruj plik PDF"
+            Content="Generate PDF file"
             Width="210"
             Height="46"
             Background="#8e81b8"

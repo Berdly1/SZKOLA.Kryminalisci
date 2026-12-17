@@ -73,7 +73,7 @@ namespace Kryminalisci
 
             if (wypelnione.Length == 0)
             {
-                MessageBox.Show("Wpisz przynajmniej jedną informację.");
+                MessageBox.Show("Enter at least one piece of information.");
                 return;
             }
 
@@ -97,7 +97,7 @@ namespace Kryminalisci
 
             if (najlepszy == null)
             {
-                MessageBox.Show("Nie znaleziono pasującej osoby.");
+                MessageBox.Show("No matching person found.");
                 return;
             }
 
