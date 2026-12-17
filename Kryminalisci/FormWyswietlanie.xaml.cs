@@ -14,9 +14,7 @@ namespace Kryminalisci
             InitializeComponent();
         }
 
-        public FormWyswietlanie(
-            Criminal criminal,
-            float zgodnosc)
+        public FormWyswietlanie(Criminal criminal, float zgodnosc)
         {
             InitializeComponent();
 
