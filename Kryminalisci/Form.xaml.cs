@@ -59,12 +59,12 @@ namespace Kryminalisci
         {
             var kryteria = new (string wpisane, Func<Criminal, string> pobierz)[]
             {
-        (Name.Text, c => c.Name),
-        (Surname.Text, c => c.Surname),
-        (Eye.Text, c => c.EyeColor),
-        (Hair.Text, c => c.HairColor),
-        (Nationality.Text, c => c.Nationality),
-        (Crime.Text, c => c.Crime)
+                (Name.Text, c => c.Name),
+                (Surname.Text, c => c.Surname),
+                (Eye.Text, c => c.EyeColor),
+                (Hair.Text, c => c.HairColor),
+                (Nationality.Text, c => c.Nationality),
+                (Crime.Text, c => c.Crime)
             };
 
             var wypelnione = kryteria
