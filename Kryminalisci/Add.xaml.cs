@@ -14,17 +14,16 @@ namespace Kryminalisci
             InitializeComponent();
         }
 
-        private void Check_Click(
-            object sender,
-            RoutedEventArgs e)
+
+        private void ButtonAdd_Click(object sender, RoutedEventArgs e)
         {
             Criminal criminal = new(
-                Name.Text,
-                Surname.Text,
-                eyeColor: Eye.Text,
-                hairColor: Hair.Text,
-                nationality: Nationality.Text,
-                crime: Crime.Text);
+               Name.Text,
+               Surname.Text,
+               eyeColor: Eye.Text,
+               hairColor: Hair.Text,
+               nationality: Nationality.Text,
+               crime: Crime.Text);
 
             GlobalVariables.AddCriminal(criminal);
 
@@ -33,6 +32,7 @@ namespace Kryminalisci
                 "Sukces",
                 MessageBoxButton.OK,
                 MessageBoxImage.Information);
+
         }
     }
 }
