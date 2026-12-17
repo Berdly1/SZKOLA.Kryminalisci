@@ -22,9 +22,9 @@ namespace Kryminalisci
         public Criminal(
             string name, 
             string surname, 
-            int age, 
-            float height,
-            float weight,
+            int age = 0, 
+            float height = 0.0f,
+            float weight = 0.0f,
             string eyeColor = "Brak informacji", 
             string hairColor = "Brak informacji", 
             string crime = "Brak informacji", 

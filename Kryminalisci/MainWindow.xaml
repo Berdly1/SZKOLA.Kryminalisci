@@ -12,15 +12,15 @@
             <ColumnDefinition Width="11*"/>
             <ColumnDefinition Width="149*"/>
         </Grid.ColumnDefinitions>
-        <TabControl x:Name="NavigationTabs" Grid.ColumnSpan="2">
-            <TabItem Header="Home" Tag="Home.xaml" Background="#c0abff">
-                <Frame x:Name="HomeFrame" Source="Home.xaml" NavigationUIVisibility="Hidden"/>
+        <TabControl x:Name="NavigationTabs" Grid.ColumnSpan="2" SelectionChanged="NavigationTabs_SelectionChanged">
+            <TabItem Header="Home" x:Name="HomeTab" Background="#c0abff">
+                <Frame x:Name="HomeFrame" NavigationUIVisibility="Hidden"/>
             </TabItem>
-            <TabItem Header="Search by form" Tag="Form.xaml" Background="#c0abff">
-                <Frame x:Name="FormFrame" Source="Form.xaml" NavigationUIVisibility="Hidden"/>
+            <TabItem Header="Search by form" x:Name="FormTab" Background="#c0abff">
+                <Frame x:Name="FormFrame" NavigationUIVisibility="Hidden"/>
             </TabItem>
-            <TabItem Header="Add Criminal" Tag="Add.xaml"  Background="#c0abff">
-                <Frame x:Name="AddFrame" Source="Add.xaml" NavigationUIVisibility="Hidden"/>
+            <TabItem Header="Add Criminal" x:Name="AddTab"  Background="#c0abff">
+                <Frame x:Name="AddFrame" NavigationUIVisibility="Hidden"/>
             </TabItem>
         </TabControl>
     </Grid>

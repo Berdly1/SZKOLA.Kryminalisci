@@ -33,12 +33,15 @@ namespace Kryminalisci
 
         private void CriminalListView_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
-            if (CriminalListView.SelectedItem == null)
+            if(e.AddedItems.Count == 0)
+            {
+                return;
+            }   
+            if (e.AddedItems[0] is not Criminal criminal)
             {
                 return;
             }
-            Criminal wynik = GlobalVariables.criminalList.GetCriminalByString(CriminalListView.SelectedItem.ToString());
-            BlokGlowny.Content = new FormWyswietlanie(wynik, 100f);
+            BlokGlowny.Content = new FormWyswietlanie(criminal, 100f);
         }
     }
 }

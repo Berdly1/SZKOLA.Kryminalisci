@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -9,10 +10,10 @@ namespace Kryminalisci
 {
     public class CriminalList
     {
-        private List<Criminal> criminals;
+        private readonly ObservableCollection<Criminal> criminals;
         public CriminalList()
         {
-            criminals = new List<Criminal>();
+            criminals = new ObservableCollection<Criminal>();
         }
         public void AddCriminal(Criminal criminal)
         {
@@ -22,7 +23,7 @@ namespace Kryminalisci
         {
             criminals.Remove(criminal);
         }
-        public List<Criminal> GetAllCriminals()
+        public ObservableCollection<Criminal> GetAllCriminals()
         {
             return criminals;
         }

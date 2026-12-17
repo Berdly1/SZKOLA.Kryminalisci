@@ -25,5 +25,11 @@ namespace Kryminalisci
             InitializeComponent();
             // po kliknieciu dodaj pokazuje ze dodano pomyslnie albo ze sie nie udalo dodac
         }
+
+        private void Check_Click(object sender, RoutedEventArgs e)
+        {
+            Criminal criminal = new Criminal(Name.Text, Surname.Text, eyeColor: Eye.Text, hairColor: Hair.Text, nationality: Nationality.Text, crime: Crime.Text);
+            GlobalVariables.criminalList.AddCriminal(criminal);
+        }
     }
 }
