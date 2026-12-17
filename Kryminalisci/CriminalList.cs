@@ -2,40 +2,46 @@
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
 
 namespace Kryminalisci
 {
     public class CriminalList
     {
-        private readonly ObservableCollection<Criminal> criminals;
-        public CriminalList()
-        {
-            criminals = new ObservableCollection<Criminal>();
-        }
+        private readonly ObservableCollection<Criminal> criminals = new();
+
         public void AddCriminal(Criminal criminal)
         {
             criminals.Add(criminal);
         }
+
         public void RemoveCriminal(Criminal criminal)
         {
             criminals.Remove(criminal);
         }
+
+        public void ReplaceAll(IEnumerable<Criminal> newCriminals)
+        {
+            criminals.Clear();
+
+            foreach (Criminal criminal in newCriminals)
+            {
+                criminals.Add(criminal);
+            }
+        }
+
         public ObservableCollection<Criminal> GetAllCriminals()
         {
             return criminals;
         }
+
         public List<Criminal> SearchCriminals(string inputText)
         {
-            IEnumerable<Criminal> wynik = criminals.Where(c => c.ToString().ToLower().Contains(inputText.ToLower()));
-
-            return wynik.ToList();
-        }
-        public Criminal GetCriminalByString(string input)
-        {
-            return criminals.FirstOrDefault(c => c.ToString().ToLower() == input.ToLower());
+            return criminals
+                .Where(criminal =>
+                    criminal.ToString().Contains(
+                        inputText,
+                        StringComparison.OrdinalIgnoreCase))
+                .ToList();
         }
     }
 }
