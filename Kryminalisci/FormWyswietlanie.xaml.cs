@@ -22,15 +22,16 @@ namespace Kryminalisci
         {
             InitializeComponent();
         }
-        public FormWyswietlanie(List<string> formData)
+        public FormWyswietlanie(Criminal criminal, float score)
         {
             InitializeComponent();
-            NameResult.Text = formData[0];
-            SurnameResult.Text = formData[1];
-            EyeResult.Text = formData[2];
-            HairResult.Text = formData[3];
-            NationalityResult.Text = formData[4];
-            CrimeResult.Text = formData[5];
+            NameResult.Text = criminal.Name;
+            SurnameResult.Text = criminal.Surname;
+            EyeResult.Text = criminal.EyeColor;
+            HairResult.Text = criminal.HairColor;
+            NationalityResult.Text = criminal.Nationality;
+            CrimeResult.Text = criminal.Crime;
+            Procenty.Text = $"{score}%";
         }
     }
 }

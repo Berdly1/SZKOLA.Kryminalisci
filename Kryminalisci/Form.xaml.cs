@@ -24,16 +24,16 @@ namespace Kryminalisci
 
         private void Check_Click(object sender, RoutedEventArgs e)
         {
-            List<string> formData = new List<string>
-            {
-                Name.Text,
-                Surname.Text,
-                Eye.Text,
-                Hair.Text,
-                Nationality.Text,
-                Crime.Text
-            };
-            NavigationService?.Navigate(new FormWyswietlanie(formData));
+            //List<string> formData = new List<string>
+            //{
+            //    Name.Text,
+            //    Surname.Text,
+            //    Eye.Text,
+            //    Hair.Text,
+            //    Nationality.Text,
+            //    Crime.Text
+            //};
+            //NavigationService?.Navigate(new FormWyswietlanie(formData));
         }
     }
 }
