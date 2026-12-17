@@ -25,5 +25,20 @@ namespace Kryminalisci
             InitializeComponent();
             CriminalListView.ItemsSource = GlobalVariables.criminalList.GetAllCriminals();
         }
+
+        private void SearchBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            CriminalListView.ItemsSource = GlobalVariables.criminalList.SearchCriminals(SearchBox.Text);
+        }
+
+        private void CriminalListView_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (CriminalListView.SelectedItem == null)
+            {
+                return;
+            }
+            Criminal wynik = GlobalVariables.criminalList.GetCriminalByString(CriminalListView.SelectedItem.ToString());
+            BlokGlowny.Content = new FormWyswietlanie(wynik, 100f);
+        }
     }
 }

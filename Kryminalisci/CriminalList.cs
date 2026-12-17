@@ -26,5 +26,15 @@ namespace Kryminalisci
         {
             return criminals;
         }
+        public List<Criminal> SearchCriminals(string inputText)
+        {
+            IEnumerable<Criminal> wynik = criminals.Where(c => c.ToString().ToLower().Contains(inputText.ToLower()));
+
+            return wynik.ToList();
+        }
+        public Criminal GetCriminalByString(string input)
+        {
+            return criminals.FirstOrDefault(c => c.ToString().ToLower() == input.ToLower());
+        }
     }
 }
