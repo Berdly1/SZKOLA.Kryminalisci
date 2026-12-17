@@ -5,16 +5,21 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Kryminalisci"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="" Height="450" Width="800"
+        Background="#c0abff">
     <Grid>
-        <TabControl x:Name="NavigationTabs">
-            <TabItem Header="Home" Tag="Home.xaml">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="11*"/>
+            <ColumnDefinition Width="149*"/>
+        </Grid.ColumnDefinitions>
+        <TabControl x:Name="NavigationTabs" Grid.ColumnSpan="2">
+            <TabItem Header="Home" Tag="Home.xaml" Background="#c0abff">
                 <Frame x:Name="HomeFrame" Source="Home.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
-            <TabItem Header="Search by form" Tag="Form.xaml">
+            <TabItem Header="Search by form" Tag="Form.xaml" Background="#c0abff">
                 <Frame x:Name="FormFrame" Source="Form.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
-            <TabItem Header="Add Criminal" Tag="Add.xaml">
+            <TabItem Header="Add Criminal" Tag="Add.xaml"  Background="#c0abff">
                 <Frame x:Name="AddFrame" Source="Add.xaml" NavigationUIVisibility="Hidden"/>
             </TabItem>
         </TabControl>

@@ -8,7 +8,7 @@
       d:DesignHeight="450"
       d:DesignWidth="800"
       Title="Home"
-      Background="#F3F6FA">
+      Background="#e7e1fa">
 
     <Grid>
         <Grid.RowDefinitions>
@@ -17,8 +17,8 @@
         </Grid.RowDefinitions>
 
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="200" />
-            <ColumnDefinition Width="150" />
+            <ColumnDefinition Width="300" />
+            <ColumnDefinition Width="250" />
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
 
@@ -30,7 +30,7 @@
                    HorizontalAlignment="Center"
                    VerticalAlignment="Center"
                    Foreground="#26364A"
-                   FontSize="14"
+                   FontSize="18"
                    FontWeight="SemiBold" />
 
         <TextBox x:Name="SearchBox"
@@ -50,7 +50,7 @@
                Grid.Column="1"
                Grid.Row="1"
                Grid.ColumnSpan="2"
-               Background="#F3F6FA"
+               Background="#efebfc"
                BorderBrush="#D8E0EA"
                BorderThickness="1" />
 
@@ -59,11 +59,11 @@
                   Grid.Column="0"
                   Grid.Row="0"
                   Grid.RowSpan="2"
-                  Background="#E8EEF5"
+                  Background="#e4dcfa"
                   Foreground="#26364A"
-                  BorderBrush="#D1DCE8"
-                  BorderThickness="0,0,1,0"
+                  BorderBrush="#FFFFFF"
+                  BorderThickness="0,0,3,0"
                   Padding="6"
-                  FontSize="14" />
+                  FontSize="18" />
     </Grid>
 </Page>
