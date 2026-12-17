@@ -4,9 +4,6 @@ using System.Windows.Controls;
 
 namespace Kryminalisci
 {
-    /// <summary>
-    /// Logika interakcji dla klasy Add.xaml
-    /// </summary>
     public partial class Add : Page
     {
         public Add()
