@@ -10,6 +10,138 @@
       Title="Add"
       Background="#F3F6FA">
 
-    <Grid Background="#F3F6FA">
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="Dodaj kryminalistę"
+                   FontSize="26"
+                   FontWeight="Bold"
+                   Foreground="#20344D"
+                   Margin="0,0,0,20"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center" />
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Name:"
+                       Foreground="#34465C"
+                       FontSize="14"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,4" />
+            <TextBox x:Name="Name"
+                     Height="32"
+                     Padding="8,4"
+                     Background="White"
+                     Foreground="#26364A"
+                     BorderBrush="#C8D3E0"
+                     BorderThickness="1"
+                     FontSize="14" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="2">
+            <TextBlock Text="Surname:"
+                       Foreground="#34465C"
+                       FontSize="14"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,4" />
+            <TextBox x:Name="Surname"
+                     Height="32"
+                     Padding="8,4"
+                     Background="White"
+                     Foreground="#26364A"
+                     BorderBrush="#C8D3E0"
+                     BorderThickness="1"
+                     FontSize="14" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="3">
+            <TextBlock Text="Eye color:"
+                       Foreground="#34465C"
+                       FontSize="14"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,4" />
+            <TextBox x:Name="Eye"
+                     Height="32"
+                     Padding="8,4"
+                     Background="White"
+                     Foreground="#26364A"
+                     BorderBrush="#C8D3E0"
+                     BorderThickness="1"
+                     FontSize="14" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="4">
+            <TextBlock Text="Hair color:"
+                       Foreground="#34465C"
+                       FontSize="14"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,4" />
+            <TextBox x:Name="Hair"
+                     Height="32"
+                     Padding="8,4"
+                     Background="White"
+                     Foreground="#26364A"
+                     BorderBrush="#C8D3E0"
+                     BorderThickness="1"
+                     FontSize="14" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="5">
+            <TextBlock Text="Nationality:"
+                       Foreground="#34465C"
+                       FontSize="14"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,4" />
+            <TextBox x:Name="Nationality"
+                     Height="32"
+                     Padding="8,4"
+                     Background="White"
+                     Foreground="#26364A"
+                     BorderBrush="#C8D3E0"
+                     BorderThickness="1"
+                     FontSize="14" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="6">
+            <TextBlock Text="Type of crime:"
+                       Foreground="#34465C"
+                       FontSize="14"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,4" />
+            <TextBox x:Name="Crime"
+                     Height="32"
+                     Padding="8,4"
+                     Background="White"
+                     Foreground="#26364A"
+                     BorderBrush="#C8D3E0"
+                     BorderThickness="1"
+                     FontSize="14" />
+        </StackPanel>
+
+        <Button x:Name="Check"
+                Content="Dodaj"
+                HorizontalAlignment="Center"
+                Grid.Row="7"
+                VerticalAlignment="Bottom"
+                Width="230"
+                Height="36"
+                Margin="0,10,0,0"
+                VerticalContentAlignment="Center"
+                Background="#237A78"
+                Foreground="White"
+                BorderBrush="#1B6665"
+                BorderThickness="1"
+                FontSize="14"
+                FontWeight="SemiBold"
+                Cursor="Hand"/>
     </Grid>
 </Page>
