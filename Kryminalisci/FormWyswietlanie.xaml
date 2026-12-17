@@ -19,6 +19,7 @@
             <RowDefinition Height="*"/>
             <RowDefinition Height="*"/>
             <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
         <Grid>
             <Grid.ColumnDefinitions>
@@ -75,5 +76,6 @@
             <TextBlock x:Name="CrimeResult"
                        FontSize="18"/>
         </StackPanel>
+        <Button x:Name="ButtonGenerate" Content="Wygeneruj plik PDF" HorizontalAlignment="Center"  Grid.Row="7" VerticalAlignment="Center"/>
     </Grid>
 </Page>
