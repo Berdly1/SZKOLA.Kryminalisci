@@ -17,6 +17,22 @@ namespace Kryminalisci
 
         private void ButtonAdd_Click(object sender, RoutedEventArgs e)
         {
+            if (string.IsNullOrWhiteSpace(Name.Text) ||
+                string.IsNullOrWhiteSpace(Surname.Text) ||
+                string.IsNullOrWhiteSpace(Eye.Text) ||
+                string.IsNullOrWhiteSpace(Hair.Text) ||
+                string.IsNullOrWhiteSpace(Nationality.Text) ||
+                string.IsNullOrWhiteSpace(Crime.Text))
+            {
+                MessageBox.Show(
+                    "Wypełnij wszystkie pola przed dodaniem kryminalisty.",
+                    "Brakujące dane",
+                    MessageBoxButton.OK,
+                    MessageBoxImage.Warning);
+
+                return;
+            }
+
             Criminal criminal = new(
                Name.Text,
                Surname.Text,
@@ -28,7 +44,7 @@ namespace Kryminalisci
             GlobalVariables.AddCriminal(criminal);
 
             MessageBox.Show(
-                "Kryminalista został dodany i zapisany.",
+                "Dodano pomyślnie.",
                 "Sukces",
                 MessageBoxButton.OK,
                 MessageBoxImage.Information);

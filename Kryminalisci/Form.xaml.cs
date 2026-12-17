@@ -22,38 +22,89 @@ namespace Kryminalisci
             InitializeComponent();
         }
 
+        //private void Check_Click(object sender, RoutedEventArgs e)
+        //{
+        //    float maxZgodnosc = 0;
+        //    Criminal? najbardziejZgodny = null;
+        //    foreach (Criminal kryminalista in GlobalVariables.criminalList.GetAllCriminals())
+        //    {
+        //        int score = 0;
+        //        if (kryminalista.Name.Trim().ToLower() == Name.Text.Trim().ToLower()) score++;
+        //        if (kryminalista.Surname.Trim().ToLower() == Surname.Text.Trim().ToLower()) score++;
+        //        if (kryminalista.EyeColor.Trim().ToLower() == Eye.Text.Trim().ToLower()) score++;
+        //        if (kryminalista.HairColor.Trim().ToLower() == Hair.Text.Trim().ToLower()) score++;
+        //        if (kryminalista.Nationality.Trim().ToLower() == Nationality.Text.Trim().ToLower()) score++;
+        //        if (kryminalista.Crime.Trim().ToLower() == Crime.Text.Trim().ToLower()) score++;
+
+        //        if (score > maxZgodnosc)
+        //        {
+        //            maxZgodnosc = score;
+        //            najbardziejZgodny = kryminalista;
+        //            if (maxZgodnosc == 6)
+        //            {
+        //                break;
+        //            }
+        //        }
+
+        //    }
+
+        //    if (najbardziejZgodny == null)
+        //    {
+        //        MessageBox.Show("Nie znaleziono pasującego kryminalisty.");
+        //        return;
+        //    }
+        //    NavigationService?.Navigate(new FormWyswietlanie(najbardziejZgodny, (maxZgodnosc/6f)*100f));
+        //}
         private void Check_Click(object sender, RoutedEventArgs e)
         {
-            float maxZgodnosc = 0;
-            Criminal? najbardziejZgodny = null;
-            foreach (Criminal kryminalista in GlobalVariables.criminalList.GetAllCriminals())
+            var kryteria = new (string wpisane, Func<Criminal, string> pobierz)[]
             {
-                int score = 0;
-                if (kryminalista.Name.Trim().ToLower() == Name.Text.Trim().ToLower()) score++;
-                if (kryminalista.Surname.Trim().ToLower() == Surname.Text.Trim().ToLower()) score++;
-                if (kryminalista.EyeColor.Trim().ToLower() == Eye.Text.Trim().ToLower()) score++;
-                if (kryminalista.HairColor.Trim().ToLower() == Hair.Text.Trim().ToLower()) score++;
-                if (kryminalista.Nationality.Trim().ToLower() == Nationality.Text.Trim().ToLower()) score++;
-                if (kryminalista.Crime.Trim().ToLower() == Crime.Text.Trim().ToLower()) score++;
-                    
-                if (score > maxZgodnosc)
-                {
-                    maxZgodnosc = score;
-                    najbardziejZgodny = kryminalista;
-                    if (maxZgodnosc == 6)
-                    {
-                        break;
-                    }
-                }
-                
-            }
-            
-            if (najbardziejZgodny == null)
+        (Name.Text, c => c.Name),
+        (Surname.Text, c => c.Surname),
+        (Eye.Text, c => c.EyeColor),
+        (Hair.Text, c => c.HairColor),
+        (Nationality.Text, c => c.Nationality),
+        (Crime.Text, c => c.Crime)
+            };
+
+            var wypelnione = kryteria
+                .Where(k => !string.IsNullOrWhiteSpace(k.wpisane))
+                .ToArray();
+
+            if (wypelnione.Length == 0)
             {
-                MessageBox.Show("Nie znaleziono pasującego kryminalisty.");
+                MessageBox.Show("Wpisz przynajmniej jedną informację.");
                 return;
             }
-            NavigationService?.Navigate(new FormWyswietlanie(najbardziejZgodny, (maxZgodnosc/6f)*100f));
+
+            Criminal? najlepszy = null;
+            int najlepszyWynik = 0;
+
+            foreach (Criminal osoba in GlobalVariables.criminalList.GetAllCriminals())
+            {
+                int zgodne = wypelnione.Count(k =>
+                    string.Equals(
+                        k.wpisane.Trim(),
+                        k.pobierz(osoba)?.Trim(),
+                        StringComparison.OrdinalIgnoreCase));
+
+                if (zgodne > najlepszyWynik)
+                {
+                    najlepszyWynik = zgodne;
+                    najlepszy = osoba;
+                }
+            }
+
+            if (najlepszy == null)
+            {
+                MessageBox.Show("Nie znaleziono pasującej osoby.");
+                return;
+            }
+
+            float procent = najlepszyWynik * 100f / wypelnione.Length;
+
+            NavigationService?.Navigate(
+                new FormWyswietlanie(najlepszy, procent));
         }
     }
 }
