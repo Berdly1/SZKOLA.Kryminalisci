@@ -61,10 +61,14 @@ namespace Kryminalisci
             {
                 (Name.Text, c => c.Name),
                 (Surname.Text, c => c.Surname),
+                (Age.Text, c => c.Age.ToString()),
+                (Height.Text, c => c.Height.ToString()),
+                (Weigt.Text, c => c.Weight.ToString()),
                 (Eye.Text, c => c.EyeColor),
                 (Hair.Text, c => c.HairColor),
                 (Nationality.Text, c => c.Nationality),
-                (Crime.Text, c => c.Crime)
+                (Crime.Text, c => c.Crime),
+                (Characteristic_features.Text, c => c.CharacteristicFeatures.ToString()),
             };
 
             var wypelnione = kryteria
