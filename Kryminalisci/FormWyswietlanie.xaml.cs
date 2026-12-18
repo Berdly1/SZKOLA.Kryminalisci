@@ -18,19 +18,25 @@ namespace Kryminalisci
 
             this.criminal = criminal;
 
+            double procent = Math.Round(zgodnosc);
+
             NameResult.Text = criminal.Name;
             SurnameResult.Text = criminal.Surname;
+            AgeResult.Text = criminal.Age.ToString();
+            HeightResult.Text = criminal.Height.ToString();
+            WeightResult.Text = criminal.Weight.ToString();
             EyeResult.Text = criminal.EyeColor;
             HairResult.Text = criminal.HairColor;
             NationalityResult.Text = criminal.Nationality;
             CrimeResult.Text = criminal.Crime;
-            Procenty.Text = $"{Math.Round(zgodnosc)}% accuracy";
-            double procent = Math.Round(zgodnosc);
+            CharacteristicResult.Text = criminal.CharacteristicFeatures;
+            Procenty.Text = $"{procent}% accuracy";
+            
             if (procent == 100)
             {
                 Procenty.Foreground = Brushes.Green;
             }
-            if (procent < 20)
+            if (procent <= 10)
             {
                 Procenty.Foreground = Brushes.Red;
             }

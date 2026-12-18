@@ -20,6 +20,10 @@
             <RowDefinition Height="*" />
             <RowDefinition Height="*" />
             <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
         </Grid.RowDefinitions>
 
         <Grid>
@@ -50,7 +54,7 @@
                       Margin="80,0,0,40"/>
         </Grid>
 
-        <StackPanel Grid.Row="1" Margin="0,10">
+        <StackPanel Grid.Row="1" Margin="0,5">
             <TextBlock Text="Name:"
                        FontWeight="Bold"
                        Foreground="#34465C"
@@ -60,7 +64,7 @@
                        Foreground="#20344D" />
         </StackPanel>
 
-        <StackPanel Grid.Row="2" Margin="0,10">
+        <StackPanel Grid.Row="2" Margin="0,5">
             <TextBlock Text="Surname:"
                        FontWeight="Bold"
                        Foreground="#34465C"
@@ -69,8 +73,38 @@
                        FontSize="18"
                        Foreground="#20344D" />
         </StackPanel>
+        
+        <StackPanel Grid.Row="3" Margin="0,5">
+            <TextBlock Text="Age:"
+                       FontWeight="Bold"
+                       Foreground="#34465C"
+                       FontSize="18" />
+            <TextBlock x:Name="AgeResult"
+                       FontSize="18"
+                       Foreground="#20344D" />
+        </StackPanel>
 
-        <StackPanel Grid.Row="3" Margin="0,10">
+        <StackPanel Grid.Row="4" Margin="0,5">
+            <TextBlock Text="Height:"
+               FontWeight="Bold"
+               Foreground="#34465C"
+               FontSize="18" />
+            <TextBlock x:Name="HeightResult"
+               FontSize="18"
+               Foreground="#20344D" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="5" Margin="0,5">
+            <TextBlock Text="Weight:"
+               FontWeight="Bold"
+               Foreground="#34465C"
+               FontSize="18" />
+            <TextBlock x:Name="WeightResult"
+               FontSize="18"
+               Foreground="#20344D" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="6" Margin="0,5">
             <TextBlock Text="Eye color:"
                        FontWeight="Bold"
                        Foreground="#34465C"
@@ -80,7 +114,7 @@
                        Foreground="#20344D" />
         </StackPanel>
 
-        <StackPanel Grid.Row="4" Margin="0,10">
+        <StackPanel Grid.Row="7" Margin="0,5">
             <TextBlock Text="Hair color:"
                        FontWeight="Bold"
                        Foreground="#34465C"
@@ -90,7 +124,7 @@
                        Foreground="#20344D" />
         </StackPanel>
 
-        <StackPanel Grid.Row="5" Margin="0,10">
+        <StackPanel Grid.Row="8" Margin="0,5">
             <TextBlock Text="Nationality:"
                        FontWeight="Bold"
                        Foreground="#34465C"
@@ -100,7 +134,7 @@
                        Foreground="#20344D" />
         </StackPanel>
 
-        <StackPanel Grid.Row="6" Margin="0,10">
+        <StackPanel Grid.Row="9" Margin="0,5">
             <TextBlock Text="Type of crime:"
                        FontWeight="Bold"
                        Foreground="#34465C"
@@ -108,6 +142,15 @@
             <TextBlock x:Name="CrimeResult"
                        FontSize="18"
                        Foreground="#20344D" />
+        </StackPanel>
+        <StackPanel Grid.Row="10" Margin="0,5">
+            <TextBlock Text="Characteristic features:"
+               FontWeight="Bold"
+               Foreground="#34465C"
+               FontSize="18" />
+            <TextBlock x:Name="FeaturesResult"
+               FontSize="18"
+               Foreground="#20344D" />
         </StackPanel>
     </Grid>
 </Page>

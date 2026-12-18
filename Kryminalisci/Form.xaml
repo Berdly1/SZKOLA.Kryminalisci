@@ -20,6 +20,10 @@
             <RowDefinition Height="*" />
             <RowDefinition Height="*" />
             <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
         </Grid.RowDefinitions>
 
         <TextBlock Grid.Row="0"
@@ -64,8 +68,56 @@
                      FontSize="18"
                       Margin="0,0,200,0"/>
         </StackPanel>
-
         <StackPanel Grid.Row="3">
+            <TextBlock Text="Age:"
+               Foreground="#34465C"
+               FontSize="18"
+               FontWeight="SemiBold"
+               Margin="0,0,0,4" />
+            <TextBox x:Name="Age"
+             Height="32"
+             Padding="8,4"
+             Background="White"
+             Foreground="#26364A"
+             BorderBrush="#C8D3E0"
+             BorderThickness="1"
+             FontSize="18" 
+             Margin="0,0,200,0"/>
+        </StackPanel>
+        <StackPanel Grid.Row="4">
+            <TextBlock Text="Height:"
+               Foreground="#34465C"
+               FontSize="18"
+               FontWeight="SemiBold"
+               Margin="0,0,0,4" />
+            <TextBox x:Name="Height"
+             Height="32"
+             Padding="8,4"
+             Background="White"
+             Foreground="#26364A"
+             BorderBrush="#C8D3E0"
+             BorderThickness="1"
+             FontSize="18" 
+             Margin="0,0,200,0"/>
+        </StackPanel>
+        <StackPanel Grid.Row="5">
+            <TextBlock Text="Weight:"
+               Foreground="#34465C"
+               FontSize="18"
+               FontWeight="SemiBold"
+               Margin="0,0,0,4" />
+            <TextBox x:Name="Weigt"
+             Height="32"
+             Padding="8,4"
+             Background="White"
+             Foreground="#26364A"
+             BorderBrush="#C8D3E0"
+             BorderThickness="1"
+             FontSize="18" 
+             Margin="0,0,200,0"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="6">
             <TextBlock Text="Eye color:"
                        Foreground="#34465C"
                        FontSize="18"
@@ -82,7 +134,7 @@
                      Margin="0,0,200,0"/>
         </StackPanel>
 
-        <StackPanel Grid.Row="4">
+        <StackPanel Grid.Row="7">
             <TextBlock Text="Hair color:"
                        Foreground="#34465C"
                        FontSize="18"
@@ -99,7 +151,7 @@
                       Margin="0,0,200,0"/>
         </StackPanel>
 
-        <StackPanel Grid.Row="5">
+        <StackPanel Grid.Row="8">
             <TextBlock Text="Nationality:"
                        Foreground="#34465C"
                        FontSize="18"
@@ -116,7 +168,7 @@
                       Margin="0,0,200,0"/>
         </StackPanel>
 
-        <StackPanel Grid.Row="6">
+        <StackPanel Grid.Row="9">
             <TextBlock Text="Type of crime:"
                        Foreground="#34465C"
                        FontSize="18"
@@ -133,10 +185,26 @@
                      FontSize="18" 
                       Margin="0,0,200,0"/>
         </StackPanel>
+        <StackPanel Grid.Row="10">
+            <TextBlock Text="Characteristic features:"
+               Foreground="#34465C"
+               FontSize="18"
+               FontWeight="SemiBold"
+               Margin="0,0,0,4" />
+            <TextBox x:Name="Characteristic_features"
+             Height="32"
+             Padding="8,4"
+             Background="White"
+             Foreground="#26364A"
+             BorderBrush="#C8D3E0"
+             BorderThickness="1"
+             FontSize="18" 
+             Margin="0,0,200,0"/>
+        </StackPanel>
 
         <Button x:Name="Check"
         Content="Check result"
-        Grid.Row="7"
+        Grid.Row="11"
         Width="230"
         Height="46"
         Margin="0,10,0,0"
