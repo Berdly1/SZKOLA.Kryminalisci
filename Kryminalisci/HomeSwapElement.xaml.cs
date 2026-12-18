@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Net.Cache;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
@@ -26,10 +27,14 @@ namespace Kryminalisci
         {
             NameResult.Text = criminal.Name;
             SurnameResult.Text = criminal.Surname;
+            AgeResult.Text = criminal.Age.ToString();
+            HeightResult.Text = criminal.Height.ToString();
+            WeightResult.Text = criminal.Weight.ToString();
             EyeResult.Text = criminal.EyeColor;
             HairResult.Text = criminal.HairColor;
             NationalityResult.Text = criminal.Nationality;
             CrimeResult.Text = criminal.Crime;
+            FeaturesResult.Text = criminal.CharacteristicFeatures;
         }
     }
 }

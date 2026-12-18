@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using static QuestPDF.Helpers.Colors;
 
 namespace Kryminalisci
 {
@@ -25,8 +26,18 @@ namespace Kryminalisci
         private void Check_Click(object sender, RoutedEventArgs e)
         {
             float maxZgodnosc = 0;
-            int wpisane = 0;
+            float wpisane = 0;
             Criminal? najbardziejZgodny = null;
+            if (Name.Text.Trim() != "") wpisane++;
+            if (Surname.Text.Trim() != "") wpisane++;
+            if (Age.Text.Trim() != "") wpisane++;
+            if (Height.Text.Trim() != "") wpisane++;
+            if (Weigt.Text.Trim() != "") wpisane++;
+            if (Eye.Text.Trim() != "") wpisane++;
+            if (Hair.Text.Trim() != "") wpisane++;
+            if (Nationality.Text.Trim() != "") wpisane++;
+            if (Crime.Text.Trim() != "") wpisane++;
+            if (Characteristic_features.Text.Trim() != "") wpisane++;
             foreach (Criminal kryminalista in GlobalVariables.criminalList.GetAllCriminals())
             {
                 int score = 0;
@@ -40,20 +51,20 @@ namespace Kryminalisci
                 if (kryminalista.Nationality.Trim().ToLower() == Nationality.Text.Trim().ToLower()) score++;
                 if (kryminalista.Crime.Trim().ToLower() == Crime.Text.Trim().ToLower()) score++;
                 if (kryminalista.CharacteristicFeatures.Trim().ToLower() == Characteristic_features.Text.Trim().ToLower()) score++;
-               
 
-                if (score > maxZgodnosc)
+                if (maxZgodnosc < score)
                 {
                     maxZgodnosc = score;
                     najbardziejZgodny = kryminalista;
-                    if (maxZgodnosc == 10)
+                    if (wpisane == score)
                     {
                         break;
                     }
                 }
 
             }
-            float procent = maxZgodnosc * 10f;
+            
+            float procent = (maxZgodnosc / wpisane) * 100f;
             if (najbardziejZgodny == null)
             {
                 MessageBox.Show("Nie znaleziono pasującego kryminalisty.");
