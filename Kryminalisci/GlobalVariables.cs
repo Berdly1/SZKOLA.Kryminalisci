@@ -17,31 +17,41 @@ namespace Kryminalisci
                 criminals = new List<Criminal>
                 {
                     new Criminal(
-                        "John",
-                        "Doe",
-                        30,
-                        85,
-                        167,
-                        crime: "Theft",
-                        nationality: "American"),
-
-                    new Criminal(
-                        "Jane",
-                        "Smith",
-                        25,
-                        70,
-                        160,
-                        crime: "Fraud",
-                        nationality: "British"),
-
-                    new Criminal(
-                        "Michael",
-                        "Johnson",
-                        40,
-                        90,
+                        "Jan",
+                        "Kowalski",
+                        35,
                         180,
-                        crime: "Assault",
-                        nationality: "Canadian")
+                        80,
+                        "Blue",
+                        "Brown",
+                        "Theft",
+                        "Polish",
+                        "Scar on a cheek"
+                    ),
+                    new Criminal(
+                        "Anna",
+                        "Nowak",
+                        28,
+                        165,
+                        60,
+                        "Green",
+                        "Blonde",
+                        "Fraud",
+                        "Polish",
+                        "Tattoo on the right arm"
+                    ),
+                    new Criminal(
+                        "Piotr",
+                        "Wiśniewski",
+                        42,
+                        175,
+                        85,
+                        "Brown",
+                        "Black",
+                        "Assault",
+                        "Polish",
+                        "Missing finger"
+                    )
                 };
 
                 storage.Save(criminals);

@@ -16,10 +16,14 @@ namespace Kryminalisci
         {
             if (string.IsNullOrWhiteSpace(Name.Text) ||
                 string.IsNullOrWhiteSpace(Surname.Text) ||
+                string.IsNullOrWhiteSpace(Age.Text) ||
+                string.IsNullOrWhiteSpace(Height.Text) ||
+                string.IsNullOrWhiteSpace(Weight.Text) ||
                 string.IsNullOrWhiteSpace(Eye.Text) ||
                 string.IsNullOrWhiteSpace(Hair.Text) ||
                 string.IsNullOrWhiteSpace(Nationality.Text) ||
-                string.IsNullOrWhiteSpace(Crime.Text))
+                string.IsNullOrWhiteSpace(Crime.Text) ||
+                string.IsNullOrWhiteSpace(CharFeatures.Text))
             {
                 MessageBox.Show(
                     "Wypełnij wszystkie pola przed dodaniem kryminalisty.",
@@ -33,10 +37,14 @@ namespace Kryminalisci
             Criminal criminal = new(
                Name.Text,
                Surname.Text,
-               eyeColor: Eye.Text,
-               hairColor: Hair.Text,
-               nationality: Nationality.Text,
-               crime: Crime.Text);
+               int.Parse(Age.Text),
+               float.Parse(Height.Text),
+               float.Parse(Weight.Text),
+               Eye.Text,
+               Hair.Text,
+               Nationality.Text,
+               Crime.Text,
+               CharFeatures.Text);
 
             GlobalVariables.AddCriminal(criminal);
 

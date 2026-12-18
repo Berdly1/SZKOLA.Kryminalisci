@@ -27,14 +27,14 @@ namespace Kryminalisci
         public Criminal(
             string name,
             string surname,
-            int age = 0,
-            float height = 0.0f,
-            float weight = 0.0f,
-            string eyeColor = "Brak informacji",
-            string hairColor = "Brak informacji",
-            string crime = "Brak informacji",
-            string nationality = "Brak informacji",
-            string characteristicFeatures = "Brak informacji")
+            int age,
+            float height,
+            float weight,
+            string eyeColor,
+            string hairColor,
+            string crime,
+            string nationality,
+            string characteristicFeatures)
         {
             Name = name;
             Surname = surname;
